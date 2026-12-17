@@ -30,8 +30,7 @@ public class Order {
 
     private String status;
 
-    @OneToMany(mappedBy = "order",
-            cascade = CascadeType.ALL)
+    @OneToMany(mappedBy = "order", cascade = CascadeType.ALL)
     private List<OrderItem> orderItems = new ArrayList<>();
 
     public Order() {

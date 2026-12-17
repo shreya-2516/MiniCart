@@ -4,7 +4,7 @@ spring:
     name: minicart
 
   datasource:
-    url: jdbc:mysql://localhost:3306/minicart_db
+    url: ${DB_URL:jdbc:mysql://gateway01.ap-southeast-1.prod.aws.tidbcloud.com:4000/minicart_db?sslMode=VERIFY_IDENTITY}
     username: ${DB_USERNAME}
     password: ${DB_PASSWORD}
 
@@ -17,4 +17,5 @@ spring:
         format_sql: true
 
 server:
-  port: 8080
+  port: ${PORT:8080}
+
